@@ -1,0 +1,22 @@
+# Game Design
+- New Game Mechanics
+  - [Firewall](game-firewall)
+  - [Intention](game-intention)
+  - [AI Ability](game-aiability)
+  - [Trap Program](game-trap)
+- [New Game Story](story-background)
+  - [Robotics Foundry](story-factory)
+  - [Shopcat](story-shopcat)
+- [Agent](agent-idea)
+  - [Owl](agent-owl)
+  - [Sentry](agent-sentry)
+  - [Phoenix](agent-phoenix)
+- [Virus](virus-idea)
+  - [Overdrive](virus-overdrive)
+  - [Rapid March](virus-rapidmarch)
+  - [Worm](virus-worm)
+- [AI System](system-idea)
+  - [NEXUS](system-NEXUS)
+  - [NEUROMA](system-NEUROMA)
+- Program
+- Daemon

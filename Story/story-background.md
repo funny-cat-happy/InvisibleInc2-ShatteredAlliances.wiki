@@ -1,0 +1,2 @@
+# Introduction
+The main background of the game is that after Incognita starting the satellite ray to clean up human beings, the remaining humans formed an inverse algorithm alliance to fight incognita. Central and Monst3r have lost. Shalem served as an operations consultant and Prism served as an intelligence consultant. Player will personally serve as commander. The corporation continuously calculates the threat level of Incognita in real time. If the threshold is exceeded, a dark event will be triggered.

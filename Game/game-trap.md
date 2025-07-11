@@ -1,0 +1,2 @@
+# Introduction
+In order to reflect the wonderful moment of hacker attack. I designed trap program, which will be triggered when certain conditions are met, which may disable Incognita's intrusion capability for a period of time, or extract its energy. The trigger of one trap program may lead to the trigger of another trap program.

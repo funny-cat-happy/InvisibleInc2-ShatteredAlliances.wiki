@@ -1,0 +1,2 @@
+# Idea
+A virus is something that is implanted into the player's system after the firewall is invaded. Some viruses are hidden and give players a sense of oppression. Some viruses are exposed, giving players enough time to prepare countermeasures.

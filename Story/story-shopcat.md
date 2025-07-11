@@ -1,0 +1,4 @@
+# Story
+During a black market deal, Shopcat intercepts the wreckage of an Akuma drone marked for destruction by Incognita, discovering its core contains blueprints for a "quantum container". This AI-sustaining technology fatally conflicts with Shopcat's own brain-machine maintenance system — Incognita's purification protocol lists all uncontrolled machine lifeforms as targets for elimination. At the same time, the Invisible Inc also lacks a hacker. And it can provide it with the necessary parts. So now it works for a Invisible Inc.  
+
+![image](https://github.com/funny-cat-happy/InvisibleInc2-ShatteredAlliances/blob/main/readmeimage/shopcat.png)  

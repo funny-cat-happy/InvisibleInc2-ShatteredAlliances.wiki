@@ -1,0 +1,4 @@
+# Idea
+AI can use various programs to generate intentions to attack players just like players using programs. For example, AI can use the march program to control the robot movement, just like the guards moved at the beginning of the enemy's turn in the original game. Different AI has different styles, just like different Corporation have different styles. For example, incognita, as the main system, is the simplest and most direct. Kill agents as much as possible. Other AI systems focus on firewall cracking, while others focus on strengthening robots.  
+
+![image](https://github.com/funny-cat-happy/InvisibleInc2-ShatteredAlliances/blob/main/readmeimage/aiability.png)  
