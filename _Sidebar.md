@@ -18,5 +18,7 @@
 - [AI System](system-idea)
   - [NEXUS](system-NEXUS)
   - [NEUROMA](system-NEUROMA)
+- Enemy
+  - [Thanatos Robot](enemy-thanatos)
 - Program
 - Daemon
