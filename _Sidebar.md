@@ -17,7 +17,7 @@
   - [Worm](virus-worm)
 - [AI System](system-idea)
   - [NEXUS](system-NEXUS)
-  - [NEUROMA](system-NEUROMA)
+  - [NEUROMS](system-NEUROMS)
 - Enemy
   - [Thanatos Robot](enemy-thanatos)
 - Program
